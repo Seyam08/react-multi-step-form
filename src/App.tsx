@@ -1,11 +1,13 @@
 import MultiStepForm from "@/components/Form/MultiStepForm";
 import { ModeToggle } from "@/components/ModeToggle";
+import { OfflineStatus } from "@/components/OfflineStatus";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
 
 function App() {
   return (
     <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
+      <OfflineStatus />
       <div className="flex flex-col min-h-svh items-center justify-center p-4 md:p-8">
         {/* Title row start*/}
         <div className="w-full flex justify-between items-center px-2 md:px-8">
